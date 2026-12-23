@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consumo de API - Productos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="contenedor">
+    <h1>Catálogo de productos</h1>
+
+    <div class="barra">
+      <button id="btnConsultar" type="button">Consultar productos</button>
+    </div>
+
+    <!-- Mensajes de estado: carga, error o vacío -->
+    <div id="estado" class="estado" role="status" aria-live="polite"></div>
+
+    <!-- Contenedor donde se insertan las tarjetas -->
+    <section id="productos" class="grid" aria-label="Lista de productos"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
